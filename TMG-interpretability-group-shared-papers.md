@@ -19,3 +19,5 @@
 9.[Why do you think that? Exploring Faithful Sentence-Level Rationales Without Supervision](https://arxiv.org/abs/2010.03384), Fqy 2022-8-22, EMNLP 2020
 
 10.[SELFEXPLAIN:Self-Explaining Architectures for Neural Text Classification](https://arxiv.org/abs/2103.12279), Yjd 2022-9-5, EMNLP 2021
+
+11.[Exploring Distantly-Labeled Rationales in Neural Network Models](https://arxiv.org/abs/2106.01809v1), Hs 2022-9-19, ACL 2021
